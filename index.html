@@ -1,0 +1,868 @@
+<!doctype
+
+ html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fragrance House — عطور أوريجينال في الإسكندرية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+ --olive:#101010; --olive-d:#000000; --sage:#8A8A85; --sand:#E3E0DA; --sand-l:#F1EFEC;
+ --gold:#9C9C97; --page:#F6F5F3; --soft:#FBFAF9; --cream:#F0EEEA; --white:#fff;
+ --line:#E4E2DE; --red:#C4301C; --cyan:#2B2B2B; --ink:#101010; --muted:#8A8A85;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',system-ui,sans-serif;background:var(--page);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px}
+
+/* top bar */
+.topbar{background:var(--page);border-bottom:1px solid var(--line);font-size:12.5px;color:#4a4a44}
+.topbar .in{display:flex;align-items:center;justify-content:space-between;height:36px}
+.topbar .mid{flex:1;text-align:center;color:#3c3c36}
+.topbar .lang{display:flex;align-items:center;gap:6px;color:#6b6b62}
+
+/* header */
+header.site{background:#fff;border-bottom:1px solid var(--line)}
+.hrow{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;height:92px}
+.search{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:11px 16px;max-width:420px}
+.search input{border:0;outline:0;flex:1;font-family:inherit;font-size:13px;background:transparent;color:var(--ink)}
+.search input::placeholder{color:#a9a9a1}
+.search .ic{color:#6b6b62;font-size:15px}
+.brand{display:flex;flex-direction:column;align-items:center;gap:2px}
+.brand .mark{width:42px;height:42px;border:1px solid var(--olive);border-radius:4px;display:grid;place-items:center;font-family:'Jost',serif;font-size:19px;letter-spacing:1px;color:var(--olive)}
+.brand .word{font-family:'Jost',sans-serif;font-size:15px;letter-spacing:.42em;color:var(--olive);text-transform:uppercase;margin-top:5px}
+.brand .sub{font-size:8.5px;letter-spacing:.32em;color:var(--sage);text-transform:uppercase}
+.brand .logo{height:40px;width:auto;display:block}
+.hicons{display:flex;align-items:center;gap:18px;justify-content:flex-end;color:var(--olive)}
+.hicons .it{position:relative;font-size:19px;display:inline-flex;align-items:center}
+.hicons .n{position:absolute;top:-7px;left:-8px;background:var(--olive);color:#fff;font-size:8px;font-weight:700;border-radius:999px;min-width:13px;height:13px;line-height:13px;text-align:center;padding:0 2px;border:1.5px solid #fff;box-sizing:content-box}
+
+.hicons .it svg{width:21px;height:21px;display:block}
+.addbtn svg{width:14px;height:14px}
+/* nav */
+nav.main{background:var(--page);border-bottom:1px solid var(--line)}
+nav.main .in{display:flex;align-items:center;justify-content:center;gap:30px;height:52px;font-size:14px;color:#3c3c36;flex-wrap:wrap}
+nav.main a{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+nav.main a:hover{color:var(--olive)}
+.tag{font-size:9.5px;padding:2px 7px;border-radius:999px;color:#fff;line-height:1.5}
+.tag.red{background:var(--red)} .tag.cyan{background:var(--cyan)}
+.chev{font-size:10px;color:#8a8a82}
+
+/* marquee */
+.marq{background:var(--olive);color:#F3F0E7;overflow:hidden;white-space:nowrap;font-size:13.5px}
+.marq .track{display:inline-flex;gap:0;animation:mv 38s linear infinite;padding:11px 0}
+.marq span{padding:0 26px;position:relative}
+.marq span:after{content:"•";position:absolute;left:0;color:rgba(255,255,255,.55)}
+@keyframes mv{from{transform:translateX(0)}to{transform:translateX(50%)}}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(100deg,#F6F3EA 0%,#EDE7D8 48%,#DED6C0 100%);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:26px;min-height:430px;padding:30px 22px}
+.hero .kicker{font-size:12px;letter-spacing:.28em;color:var(--sage);text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:52px;font-weight:500;line-height:1.35;color:#4b4a42;margin-bottom:14px}
+.hero h1 b{font-weight:800;color:var(--olive)}
+.hero p{font-size:15px;color:#5d5c53;max-width:440px;margin-bottom:24px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:5px;padding:13px 26px;font-size:14px;font-weight:700;border:1px solid transparent}
+.btn-dark{background:var(--olive);color:#fff}
+.btn-sand{background:var(--sand);color:#3b3a30}
+.btn-line{border-color:var(--olive);color:var(--olive);background:transparent}
+.hero .shot{position:relative;display:grid;place-items:center;order:-1;overflow:hidden}
+.hero .collage{display:flex;align-items:flex-end;justify-content:center;gap:4px}
+.hero .collage img{filter:drop-shadow(0 18px 22px rgba(60,55,40,.18));object-fit:contain;mix-blend-mode:multiply;max-width:31%}
+.hero .collage .p1{max-height:290px;transform:translateY(-16px)}
+.hero .collage .p2{max-height:400px;z-index:2}
+.hero .collage .p3{max-height:270px;transform:translateY(-4px)}
+.hero .arrow{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.75);border:1px solid var(--line);display:grid;place-items:center;font-size:16px;color:#55544b}
+.hero .arrow.r{right:16px} .hero .arrow.l{left:16px}
+.hero .dots{display:flex;gap:7px;justify-content:center;padding-bottom:16px}
+.hero .dots i{width:22px;height:3px;background:#c9c5b6;border-radius:2px}
+.hero .dots i.on{background:var(--olive)}
+
+/* sections */
+section{padding:44px 0}
+.shead{text-align:center;margin-bottom:26px}
+.shead h2{font-size:34px;font-weight:500;color:var(--ink);line-height:1.4}
+.shead h2 b{font-weight:800;color:var(--olive)}
+.shead p{font-size:13px;color:var(--muted);margin-top:6px}
+.rule{display:flex;align-items:center;gap:18px;justify-content:center}
+.rule:before,.rule:after{content:"";height:1px;background:var(--line);flex:0 0 90px}
+
+/* cards */
+.grid{display:grid;gap:16px}
+.g5{grid-template-columns:repeat(5,1fr)}
+.g6{grid-template-columns:repeat(6,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.cimg{position:relative;background:linear-gradient(180deg,#F7F6F3 0%,#EDEBE5 100%);aspect-ratio:1/1;display:grid;place-items:center;padding:14px}
+.cimg img{max-height:100%;object-fit:contain;mix-blend-mode:multiply}
+.cimg .wm{position:absolute;inset:auto 0 34%;text-align:center;font-family:'Jost';font-size:30px;letter-spacing:.3em;color:rgba(46,58,36,.07);pointer-events:none}
+.cimg .pill{position:absolute;top:9px;left:9px;font-size:10.5px;font-weight:700;color:#fff;padding:2px 8px;border-radius:4px}
+.pill.red{background:var(--red)} .pill.cyan{background:var(--cyan)}
+.cico{position:absolute;bottom:8px;right:8px;display:flex;gap:6px;color:#8a8a82;font-size:14px}
+.cico span{width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;font-size:12px}
+.orig{position:absolute;bottom:8px;left:8px;background:var(--gold);color:#3a2f12;font-size:8px;font-weight:800;border-radius:3px;padding:2px 5px;line-height:1.2;text-align:center}
+.orig b{display:block;font-size:9px}
+.orig i{font-style:normal;font-size:6.5px;letter-spacing:.04em}
+.cbody{padding:11px 11px 12px;text-align:center;display:flex;flex-direction:column;gap:4px;flex:1}
+.cbrand{font-size:10.5px;color:#a5a59c;letter-spacing:.06em}
+.ctitle{font-size:12.5px;font-weight:400;color:#3f3e37;line-height:1.55;min-height:39px}
+.crate{font-size:11px;color:#a5a59c;display:flex;align-items:center;justify-content:center;gap:5px}
+.stars{color:var(--gold);letter-spacing:1px;font-size:11px}
+.cprice{font-size:14px;font-weight:800;color:var(--ink);display:flex;align-items:baseline;justify-content:center;gap:6px;flex-wrap:wrap}
+.cprice .old{font-size:11.5px;font-weight:400;color:var(--red);text-decoration:line-through}
+.addbtn{margin-top:6px;width:100%;background:#fff;border:1px solid #D8D5CC;border-radius:4px;padding:8px 6px;font-size:12px;color:#3f3e37;display:flex;align-items:center;justify-content:center;gap:6px}
+.addbtn:hover{background:var(--sand);border-color:var(--sand)}
+.more{display:flex;justify-content:center;margin-top:22px}
+.more a{background:var(--olive);color:#fff;font-size:13px;padding:11px 30px;border-radius:4px}
+
+/* trust */
+.trust{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust h2{text-align:center;font-size:28px;font-weight:500;margin-bottom:26px}
+.trust .g{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center}
+.trust .ic{color:var(--olive);margin-bottom:10px;display:flex;justify-content:center}
+.trust .ic svg{width:44px;height:44px}
+.trust h4{font-size:15px;font-weight:700;margin-bottom:3px}
+.trust p{font-size:12px;color:var(--muted)}
+
+/* tabs */
+.tabs{display:flex;justify-content:center;gap:26px;margin-bottom:22px;font-size:20px;color:#a7a79e}
+.tabs .on{color:var(--olive);border-bottom:2px solid var(--olive);padding-bottom:4px}
+.g6 .card .cimg{aspect-ratio:1/1}
+
+/* note finder */
+.finder{background:linear-gradient(100deg,#E9E4D5,#DDD6C2);border-radius:10px;padding:34px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.finder h2{font-size:26px;font-weight:500;color:#3f3e33;margin-bottom:6px}
+.finder p{font-size:13px;color:#5f5d50}
+
+
+/* v3 additions */
+.pill.gift{background:#fff;color:var(--olive);border:1px solid var(--olive);left:auto;right:8px;font-weight:800;letter-spacing:.02em}
+.coupon{background:var(--olive);color:#fff;border-radius:4px;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.coupon .cl{display:flex;align-items:center;gap:14px}
+.coupon .cbadge{display:grid;place-items:center;width:52px;height:52px;border:1.5px dashed rgba(255,255,255,.55);border-radius:4px;font-size:17px;font-weight:800}
+.coupon b{font-size:19px;display:block}
+.coupon i{font-style:normal;font-size:10.5px;letter-spacing:.22em;color:rgba(255,255,255,.65)}
+.coupon .cr{font-size:13px;color:rgba(255,255,255,.85)}
+.coupon .cr b{display:inline;font-size:14px;background:#fff;color:var(--olive);border-radius:3px;padding:2px 8px}
+.finder2{display:grid;grid-template-columns:1fr 1.05fr;gap:26px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:4px;padding:26px 24px}
+.finder2 .ftxt h2{font-size:25px;line-height:1.5;color:var(--ink);margin-bottom:10px}
+.finder2 .ftxt p{font-size:13.5px;color:var(--muted);margin-bottom:18px;max-width:340px}
+.fcard{background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:16px 16px 10px}
+.frow{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:9px 0;border-bottom:1px solid var(--line)}
+.frow:last-child{border-bottom:0}
+.flabel{font-size:11.5px;color:var(--muted);min-width:58px}
+.fchip{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;color:#4a4a42}
+.fchip.on{background:var(--olive);border-color:var(--olive);color:#fff}
+footer .pay .pm{background:#fff;color:#101010;border-radius:3px;font-size:9px;padding:4px 8px;display:inline-flex;align-items:center;letter-spacing:.02em}
+footer .pay .pm b{font-weight:800;font-size:9.5px}
+footer .pay .pm.cod{background:transparent;border:1px solid rgba(255,255,255,.25);color:#EDEADF}
+
+.blogos{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 18px;align-items:center;justify-items:center}
+.blogos a{font-family:'Jost',sans-serif;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:#2b2b2b;opacity:.72;text-align:center;line-height:1.2;white-space:nowrap}
+.blogos a:hover{opacity:1}
+
+.promo2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ptile{position:relative;display:block;background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.ptile img{width:100%;height:250px;object-fit:cover;display:block;background:#F4F3F1}
+.plabel{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.6));color:#fff}
+.plabel b{font-size:18px;display:block;margin-bottom:2px}
+.plabel span{font-size:12px;opacity:.9}
+.grid.g4{grid-template-columns:repeat(4,1fr)}
+footer .news{display:flex;align-items:center;justify-content:space-between;gap:18px;border-top:1px solid rgba(255,255,255,.14);padding:22px 0;margin-top:8px}
+footer .news b{display:block;font-size:15px;margin-bottom:3px}
+footer .news span{font-size:12px;color:rgba(255,255,255,.6)}
+footer .news form{display:flex;gap:8px}
+footer .news input{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:3px;padding:10px 12px;color:#fff;font-family:inherit;font-size:12px;width:230px}
+footer .news button{background:#fff;color:var(--olive);border:0;border-radius:3px;padding:10px 18px;font-family:inherit;font-size:12px;font-weight:700}
+
+/* brands */
+.brands{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.brands{gap:34px;row-gap:20px}
+.brands a{border:0;background:none;border-radius:0;padding:0;font-family:'Jost',sans-serif;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:#9b9b96}
+.brands a:hover{color:var(--olive)}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gal div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;display:grid;place-items:center;min-height:210px}
+.gal img{max-height:170px;object-fit:contain}
+
+/* reviews */
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev .c{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px;text-align:center}
+.rev .t{font-size:13px;color:#4a4a42;margin:10px 0 12px;line-height:1.85}
+.rev .n{font-size:12px;color:var(--muted)}
+
+/* faq */
+.faq{max-width:900px;margin:0 auto}
+.faq .row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:15px 18px;margin-bottom:10px;font-size:14px;color:#3f3e37}
+.faq .row .pl{margin-right:auto;width:26px;height:26px;background:var(--olive);color:#fff;border-radius:3px;display:grid;place-items:center;font-size:15px;order:-1;margin-left:0;margin-right:0}
+
+/* footer */
+footer.site{background:var(--olive);color:#E7E4D8;padding:44px 0 0;margin-top:20px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;padding-bottom:30px}
+footer h4{font-size:14px;color:#fff;margin-bottom:12px}
+footer li{list-style:none;font-size:12.5px;color:#CFCBBD;margin-bottom:7px}
+footer .about{font-size:12.5px;color:#CFCBBD;line-height:1.9;max-width:330px}
+footer .pay{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+footer .pay span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:4px;font-size:9.5px;padding:3px 8px;color:#EDEADF}
+footer .bot{border-top:1px solid rgba(255,255,255,.14);padding:14px 0;font-size:11.5px;color:#B9B5A6;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.wa{position:fixed;bottom:22px;left:22px;width:52px;height:52px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;font-size:26px;box-shadow:0 10px 22px rgba(0,0,0,.2);z-index:40}
+
+@media (max-width:1024px){
+ .g5,.g6{grid-template-columns:repeat(3,1fr)}
+ .hero h1{font-size:38px}
+ .hero .in{min-height:400px}
+ .trust .g{grid-template-columns:repeat(2,1fr);gap:26px}
+ .rev{grid-template-columns:1fr}
+ footer .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+ .wrap{padding:0 14px}
+ .topbar .in{display:block;text-align:center;padding:6px 14px}
+ .topbar .lang,.topbar .in>div:last-child{display:none}
+ .brand{grid-column:2;grid-row:1}
+ .hicons{grid-column:3;grid-row:1}
+ .topbar .in{font-size:11px;line-height:1.6}
+ .topbar .mid{white-space:normal}
+ .topbar .lang{display:none}
+ .hrow{grid-template-columns:1fr auto 1fr;height:auto;padding:12px 0;gap:10px}
+ .search{display:none}
+ .brand .logo{height:26px}
+ .hicons{gap:13px}
+ .hicons .it{font-size:17px}
+ nav.main .in{height:auto;padding:0;gap:0;font-size:11.5px;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}
+ nav.main .in::-webkit-scrollbar{display:none}
+ nav.main a{padding:10px 12px;border-left:1px solid var(--line)}
+ nav.main a:last-child{border-left:0}
+
+ .marq{font-size:11.5px}
+ .hero .in{grid-template-columns:1fr;min-height:0;padding:22px 14px 10px;gap:8px;text-align:center}
+ .hero .shot{order:-1}
+ .hero .shot img{max-height:230px}
+ .hero h1{font-size:27px;line-height:1.45}
+ .hero p{font-size:13px;margin:0 auto 16px}
+ .hero .cta{justify-content:center}
+ .finder2{grid-template-columns:1fr;padding:18px 14px;gap:16px}
+ .finder2 .ftxt h2{font-size:19px}
+ .coupon{flex-direction:column;align-items:flex-start;gap:10px;padding:14px}
+ .coupon b{font-size:15px}
+ .coupon .cbadge{width:42px;height:42px;font-size:14px}
+ .frow{gap:5px}
+ .fchip{font-size:11px;padding:4px 9px}
+ .flabel{min-width:50px;font-size:10.5px}
+ .promo2{grid-template-columns:1fr;gap:12px}
+ .ptile img{height:170px}
+ .grid.g4{grid-template-columns:repeat(2,1fr)}
+ footer .news{flex-direction:column;align-items:flex-start;gap:12px}
+ footer .news form{width:100%}
+ footer .news input{width:100%}
+ .blogos{grid-template-columns:repeat(3,1fr);gap:20px 8px}
+ .blogos a{font-size:10.5px;letter-spacing:.1em;white-space:normal}
+ .hero .arrow{display:none}
+ section{padding:28px 0}
+ .shead h2{font-size:23px}
+ .shead p{font-size:12px}
+ .rule:before,.rule:after{flex:0 0 34px}
+ .g5,.g6{grid-template-columns:repeat(2,1fr);gap:10px}
+ .cimg{padding:10px}
+ .ctitle{font-size:11.5px;min-height:36px}
+ .cprice{font-size:12.5px}
+ .addbtn{font-size:11px;padding:7px 4px}
+ .trust h2{font-size:21px}
+ .trust .g{gap:20px}
+ .trust h4{font-size:13px} .trust p{font-size:11px}
+ .tabs{font-size:16px;gap:18px}
+ .finder{flex-direction:column;text-align:center;padding:24px 18px}
+ .finder h2{font-size:19px}
+ .gal{grid-template-columns:1fr 1fr}
+ .faq .row{font-size:12.5px}
+ footer .cols{grid-template-columns:1fr;gap:22px}
+ footer .bot{font-size:10.5px}
+ .wa{width:46px;height:46px;font-size:22px;bottom:16px;left:16px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap in">
+  <div class="lang">English <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" style="width:14px;height:14px"><circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2M12 3.4c2.4 2.4 3.6 5.4 3.6 8.6s-1.2 6.2-3.6 8.6c-2.4-2.4-3.6-5.4-3.6-8.6S9.6 5.8 12 3.4z"/></svg></div>
+  <div class="mid">عرض: اشتري ١ واحصل على ١ مجانًا على عطور مختارة · الدفع عند الاستلام</div>
+  <div style="width:64px"></div>
+</div></div>
+
+<header class="site"><div class="wrap hrow">
+  <div class="search"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:15px;height:15px"><circle cx="11" cy="11" r="6.2"/><path d="M15.6 15.6L20 20"/></svg></span><input placeholder="ابحث عن عطر أو ماركة"></div>
+  <a class="brand" href="#"><img class="logo" src="logo-black.png" alt="Fragrance House"></a>
+  <div class="hicons">
+    <a class="it" href="#" aria-label="السلة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg><span class="n">0</span></a>
+    <a class="it" href="#" aria-label="المفضلة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 3C19.5 15.4 12 20 12 20z"/></svg><span class="n">0</span></a>
+    <a class="it" href="#" aria-label="حسابي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8.5" r="3.4"/><path d="M4.8 20c1-3.6 3.8-5.6 7.2-5.6s6.2 2 7.2 5.6"/></svg></a>
+    <a class="it" href="#" aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="6.2"/><path d="M15.6 15.6L20 20"/></svg></a>
+  </div>
+</div></header>
+
+<nav class="main"><div class="wrap in">
+  <a href="#">تسوّق <span class="chev">⌄</span></a>
+  <a href="#">عطور أصلية</a>
+  <a href="#">عطور كوبي</a>
+  <a href="#">الأكثر مبيعًا <span class="tag red">الأكثر</span></a>
+  <a href="#">وصل حديثًا <span class="tag cyan">جديد</span></a>
+  <a href="#">العروض <span class="tag red">عرض</span></a>
+  <a href="#">تغليف الهدايا</a>
+  <a href="#">بدون بوكس</a>
+  <a href="#">اكتشف برفانك <span class="tag cyan">جديد</span></a>
+</div></nav>
+
+<div class="marq"><div class="track">
+  <span>شحن مجاني للأوردرات فوق ٢٥٠٠ جنيه</span><span>١+١ مجانًا – خصم 50%</span><span>شحن لكل محافظات مصر</span><span>الدفع عند الاستلام</span>
+  <span>شحن مجاني للأوردرات فوق ٢٥٠٠ جنيه</span><span>١+١ مجانًا – خصم 50%</span><span>شحن لكل محافظات مصر</span><span>الدفع عند الاستلام</span>
+</div></div>
+
+<div class="hero">
+  <div class="wrap in">
+    <div>
+      <div class="kicker">مجموعة نهاية العام · وصل حديثًا</div>
+      <h1>مجموعة <b>الشتاء</b><br>عطور مختارة بأسعار الجملة</h1>
+      <p>عطور أوريجينال ١٠٠٪، توصيل لكل محافظات مصر، والدفع عند الاستلام.</p>
+      <div class="cta"><a class="btn btn-dark" href="#">اكتشف المجموعة</a></div>
+    </div>
+    <div class="shot">
+      <div class="collage">
+        <img class="p1" src="https://easyorders.fra1.digitaloceanspaces.com/1788267447614214244.webp" alt="عطر فريجرانس هاوس">
+        <img class="p2" src="https://easyorders.fra1.digitaloceanspaces.com/1788269003835720824.webp" alt="عطر فريجرانس هاوس">
+        <img class="p3" src="https://easyorders.fra1.digitaloceanspaces.com/1788267855708843542.jpg" alt="عطر فريجرانس هاوس">
+      </div>
+      <span class="arrow r">‹</span><span class="arrow l">›</span>
+    </div>
+  </div>
+  <div class="dots"><i class="on"></i><i></i><i></i></div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="shead"><h2>اشتري <b>١</b> واحصل على <b>٢</b> مجانًا</h2><p>عروض نهاية العام</p></div>
+    <div class="grid g5"><article class="card">
+  <div class="cimg">
+    <span class="pill gift">هدية</span><span class="pill red">-81%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/burb-mini.png?v=1778176109" alt="Her Elixir -30ML (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Burberry</div>
+    <h3 class="ctitle">Her Elixir -30ML (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>350 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill gift">هدية</span><span class="pill red">-81%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/belle30_6861de76-c6bd-469e-a551-d2df841725b4.png?v=1778176183" alt="La Vie Est Belle -30ML “without box”" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Lancôme</div>
+    <h3 class="ctitle">La Vie Est Belle -30ML “without box”</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>350 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill gift">هدية</span><span class="pill red">-81%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/HER-MINI.png?v=1778176390" alt="Her -30ML (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Burberry</div>
+    <h3 class="ctitle">Her -30ML (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>350 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill gift">هدية</span><span class="pill red">-81%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/gardenia-mini.png?v=1778176268" alt="Flora Gorgeous magnolia EDP -30ML (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Gucci</div>
+    <h3 class="ctitle">Flora Gorgeous magnolia EDP -30ML (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>350 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill gift">هدية</span><span class="pill red">-81%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/flora_df9fac21-34c9-4a2c-ab37-afb1512da9fc.png?v=1778176213" alt="Flora Gorgeous Gardinia EDP -30ML “without box”" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Gucci</div>
+    <h3 class="ctitle">Flora Gorgeous Gardinia EDP -30ML “without box”</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>350 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article></div>
+    <div class="more"><a href="#">عرض الكل ←</a></div>
+  </div>
+</section>
+
+<div class="trust"><section><div class="wrap">
+  <h2>ليه تختار فريجرانس هاوس؟</h2>
+  <div class="g">
+    <div><div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 6l14 5v11c0 9-6 16-14 20-8-4-14-11-14-20V11l14-5z"/><path d="M17 24l5 5 9-10"/></svg></div><h4>ضمان</h4><p>رضاك مضمون بالكامل</p></div>
+    <div><div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h22v17H19l-7 6v-6H9z"/><path d="M35 20h4v17h-3l-5 5v-5h-6"/></svg></div><h4>دعم أونلاين</h4><p>فريق جاهز يساعدك</p></div>
+    <div><div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="14" width="36" height="22" rx="3"/><path d="M6 21h36"/><path d="M12 29h7"/></svg></div><h4>الدفع</h4><p>كاش عند الاستلام</p></div>
+    <div><div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 16h20v16H4z"/><path d="M24 21h9l7 7v4h-16z"/><circle cx="13" cy="34" r="3.4"/><circle cx="33" cy="34" r="3.4"/></svg></div><h4>توصيل سريع</h4><p>الشحن خلال ٢ لـ ٤ أيام</p></div>
+  </div>
+</div></section></div>
+
+<section>
+  <div class="wrap">
+    <div class="tabs"><span class="on">وصل حديثًا</span><span>الأكثر مبيعًا</span></div>
+    <div class="grid g6"><article class="card">
+  <div class="cimg">
+    
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/product_image_1766681013435_1_b131ff26-5426-4f15-872d-a12c4d057e13.webp?v=1781126918" alt="Boss The Scent Absolute for Men – EDT – 100ml (without box) (Copy)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Hugo Boss</div>
+    <h3 class="ctitle">Boss The Scent Absolute for Men – EDT – 100ml (without box) (Copy)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"> <b>950 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill red">-49%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/born-in-roma-pink_outlet.png?v=1778176340" alt="Valentino Born In Roma RENDEZ-VOUS PINK EDP-100ML (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Valentino</div>
+    <h3 class="ctitle">Valentino Born In Roma RENDEZ-VOUS PINK EDP-100ML (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>950 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill red">-49%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/noir-outlet_b9538ec4-7ca5-4458-9f1d-9a2814777428.png?v=1778176101" alt="Lacoste black L.12.12 Noir Intense EDT -100ML (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Lacoste</div>
+    <h3 class="ctitle">Lacoste black L.12.12 Noir Intense EDT -100ML (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،955 ج.م</span> <b>1،000 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill cyan">جديد</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/014817156743_1.jpg?v=1780934293" alt="Boss The Scent Intense for Men – EDT – 100ml (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Hugo Boss</div>
+    <h3 class="ctitle">Boss The Scent Intense for Men – EDT – 100ml (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"> <b>950 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill red">-49%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/theoneintense.png?v=1778176280" alt="Dolce&amp;gabbana THE ONE intense – EDP -100ML (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Dolce &amp; Gabbana</div>
+    <h3 class="ctitle">Dolce&amp;gabbana THE ONE intense – EDP -100ML (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>950 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill red">-49%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/leau-privee.png?v=1778176147" alt="MADEMOISELLE L’Eau Privée Night EDP -100ml (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Chanel</div>
+    <h3 class="ctitle">MADEMOISELLE L’Eau Privée Night EDP -100ml (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">2،249 ج.م</span> <b>1،150 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article></div>
+    <div class="more"><a href="#">عرض الكل ←</a></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="shead"><h2 class="rule">العطور الأصلية</h2><p>تصفّح مجموعتنا من العطور الأصلية ١٠٠٪</p></div>
+    <div class="grid g5"><article class="card">
+  <div class="cimg">
+    
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/arrogate_8171989c-a554-453e-8e59-8dfb2003db95.png?v=1778176253" alt="Arrogate Pink EDP -200ML (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Maison Alhambra</div>
+    <h3 class="ctitle">Arrogate Pink EDP -200ML (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>1،300 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill red">-68%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/Screenshot2026-08-15at2.33.08PM.png?v=1786793640" alt="Laverne Luxury Perfume Mist Gift Set (3 pcs × 100ml)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Laverne</div>
+    <h3 class="ctitle">Laverne Luxury Perfume Mist Gift Set (3 pcs × 100ml)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">2،800 ج.م</span> <b>900 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill red">-81%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/burb-mini.png?v=1778176109" alt="Her Elixir -30ML (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Burberry</div>
+    <h3 class="ctitle">Her Elixir -30ML (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>350 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill red">-81%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/belle30_6861de76-c6bd-469e-a551-d2df841725b4.png?v=1778176183" alt="La Vie Est Belle -30ML “without box”" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Lancôme</div>
+    <h3 class="ctitle">La Vie Est Belle -30ML “without box”</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>350 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill red">-81%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/HER-MINI.png?v=1778176390" alt="Her -30ML (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Burberry</div>
+    <h3 class="ctitle">Her -30ML (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>350 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="shead"><h2 class="rule">عروض الباقات</h2><p>باقات بأسعار أوفر</p></div>
+    <div class="grid g5"><article class="card">
+  <div class="cimg">
+    <span class="pill cyan">جديد</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/arrogate_8171989c-a554-453e-8e59-8dfb2003db95.png?v=1778176253" alt="Arrogate Pink EDP -200ML (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Maison Alhambra</div>
+    <h3 class="ctitle">Arrogate Pink EDP -200ML (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>1،300 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/pink-diamond.png?v=1778176413" alt="Pink Diamond Sakura – 200ML (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Maison Alhambra</div>
+    <h3 class="ctitle">Pink Diamond Sakura – 200ML (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،858 ج.م</span> <b>1،400 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/4863d319-163b-4afb-81b4-67f6ed6a5e3d-1000x1000-cJqgWVHFKL6m2wFJq3BqKFZLCajAGtFkke8Bn6ce.png?v=1780934330" alt="Assaf Wild Colt 200ml – EDP – 200ml (without box)" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Assaf</div>
+    <h3 class="ctitle">Assaf Wild Colt 200ml – EDP – 200ml (without box)</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"> <b>1،200 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill red">-49%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/vanille.png?v=1778176216" alt="Tomford Tobacco Vanille EDP -100ML" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Tom Ford</div>
+    <h3 class="ctitle">Tomford Tobacco Vanille EDP -100ML</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">2،346 ج.م</span> <b>1،200 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill red">-49%</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/Untitled-design-2.png?v=1778176211" alt="La Vie Est Belle for Women EDP -75ml" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+    <span class="orig"><b>100%</b><i>أصلي</i></span>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Lancôme</div>
+    <h3 class="ctitle">La Vie Est Belle for Women EDP -75ml</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">2،346 ج.م</span> <b>1،200 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="coupon">
+      <div class="cl">
+        <span class="cbadge">١+١</span>
+        <div><b>الاشتراك ١+١ مجانًا</b><i>BUY 1 GET 1 FREE</i></div>
+      </div>
+      <div class="cr">كود <b>FH11</b> — على العطور المختارة</div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="finder2">
+      <div class="ftxt">
+        <h2>مش عارف تختار برفانك؟<br>ابدأ من النوتات اللي بتحبها</h2>
+        <p>اختار النوتة اللي بتحبها من كل سطر، وإحنا نطلعلك العطور اللي على ذوقك في ثانية.</p>
+        <a class="btn btn-dark" href="#">اعرض النتيجة</a>
+      </div>
+      <div class="fcard">
+        <div class="frow"><span class="flabel">العائلة</span><span class="fchip on">عودي</span><span class="fchip">زهري</span><span class="fchip">خشبي</span><span class="fchip">حمضي</span></div>
+        <div class="frow"><span class="flabel">الإحساس</span><span class="fchip on">دافي</span><span class="fchip">منعش</span><span class="fchip">حلو</span><span class="fchip">قوي</span></div>
+        <div class="frow"><span class="flabel">الموسم</span><span class="fchip">شتا</span><span class="fchip on">سهرة</span><span class="fchip">نهار</span><span class="fchip">شغل</span></div>
+        <div class="frow"><span class="flabel">السعر</span><span class="fchip">لحد ٥٠٠</span><span class="fchip">٥٠٠–١٠٠٠</span><span class="fchip">أكتر من ١٠٠٠</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="shead"><h2 class="rule">تسوّق حسب الماركة</h2></div>
+    <div class="blogos"><a href="#">DIOR</a><a href="#">CHANEL</a><a href="#">GUCCI</a><a href="#">PRADA</a><a href="#">VERSACE</a><a href="#">BURBERRY</a><a href="#">ARMANI</a><a href="#">SAINT LAURENT</a><a href="#">LANCÔME</a><a href="#">LATTAFA</a><a href="#">AMOUAGE</a><a href="#">CAROLINA HERRERA</a><a href="#">JEAN PAUL GAULTIER</a><a href="#">PACO RABANNE</a><a href="#">VALENTINO</a><a href="#">HUGO BOSS</a><a href="#">DOLCE & GABBANA</a><a href="#">TOM FORD</a></div>
+  </div>
+</section>
+
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="promo2">
+      <a class="ptile" href="#"><img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/Screenshot2026-08-15at2.33.08PM.png?v=1786793640" alt="بوكسات الهدايا"><div class="plabel"><b>بوكسات الهدايا</b><span>تغليف وكارت إهداء مجانًا</span></div></a>
+      <a class="ptile" href="#"><img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/belle30_6861de76-c6bd-469e-a551-d2df841725b4.png?v=1778176183" alt="عطور الصيف"><div class="plabel"><b>عطور الصيف</b><span>خفيفة ومنعشة</span></div></a>
+    </div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="shead"><h2 class="rule">بوكسات الهدايا</h2><p>بوكسات جاهزة بتغليف وكارت إهداء</p></div>
+    <div class="grid g4"><article class="card">
+  <div class="cimg">
+    <span class="pill cyan">بوكس</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/burb-mini.png?v=1778176109" alt="بوكس هدية — عطر + كارت" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Fragrance House</div>
+    <h3 class="ctitle">بوكس هدية LAVERNE – ٣ عطور</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">1،900 ج.م</span> <b>1،450 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill cyan">بوكس</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/arrogate_8171989c-a554-453e-8e59-8dfb2003db95.png?v=1778176253" alt="بوكس هدية — ٢ عطر" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Fragrance House</div>
+    <h3 class="ctitle">بوكس هدية — عطر + كارت</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">2،900 ج.م</span> <b>2،200 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill cyan">بوكس</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/belle30_6861de76-c6bd-469e-a551-d2df841725b4.png?v=1778176183" alt="بوكس هدية — ٣ عطور" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Fragrance House</div>
+    <h3 class="ctitle">بوكس هدية — عطر مصغّر</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">3،800 ج.م</span> <b>2،950 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article><article class="card">
+  <div class="cimg">
+    <span class="pill cyan">بوكس</span>
+    <img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/Screenshot2026-08-15at2.33.08PM.png?v=1786793640" alt="بوكس هدية فاخر + تغليف" loading="lazy">
+    <span class="wm">FH</span>
+    <div class="cico"><span>♡</span><span>◎</span></div>
+  </div>
+  <div class="cbody">
+    <div class="cbrand">Fragrance House</div>
+    <h3 class="ctitle">بوكس هدية فاخر + تغليف</h3>
+    <div class="crate"><span class="stars">★★★★★</span> <span class="rc">مراجعة</span></div>
+    <div class="cprice"><span class="old">4،500 ج.م</span> <b>3،600 ج.م</b></div>
+    <button class="addbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px"><path d="M5.2 8h13.6l-1.1 11.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9L5.2 8z"/><path d="M9.4 10.6V6.9a2.6 2.6 0 0 1 5.2 0v3.7"/></svg> أضف للسلة</button>
+  </div>
+</article></div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="shead"><h2 class="rule">تغليف وكروت الهدايا</h2><p>نغلفلك الهدية ونجهز كارت إهداء مجانًا</p></div>
+    <div class="gal">
+      <div><img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/Screenshot2026-08-15at2.33.08PM.png?v=1786793640" alt="تغليف هدايا"></div>
+      <div><img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/burb-mini.png?v=1778176109" alt="كروت إهداء"></div>
+      <div><img src="https://cdn.shopify.com/s/files/1/0948/0978/4622/files/belle30_6861de76-c6bd-469e-a551-d2df841725b4.png?v=1778176183" alt="بوكس هدية"></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="shead"><h2 class="rule">يقول العملاء عنا</h2></div>
+    <div class="rev">
+      <div class="c"><div class="stars">★★★★★</div><p class="t">«الريحة ثابتة وأصلية، والتوصيل وصل في يومين.»</p><div class="n">محمود · الإسكندرية</div></div>
+      <div class="c"><div class="stars">★★★★★</div><p class="t">«طلبت بوكس هدية والتغليف كان حلو جدًا.»</p><div class="n">سارة · القاهرة</div></div>
+      <div class="c"><div class="stars">★★★★★</div><p class="t">«الأسعار أحسن من أي مكان والدفع عند الاستلام.»</p><div class="n">كريم · المنصورة</div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="shead"><h2 class="rule">الأسئلة الشائعة</h2></div>
+    <div class="faq">
+      <div class="row">هل المنتجات أصلية؟<span class="pl">+</span></div>
+      <div class="row">الشحن بياخد قد إيه؟<span class="pl">+</span></div>
+      <div class="row">في استبدال أو استرجاع؟<span class="pl">+</span></div>
+      <div class="row">بتوصلوا لكل المحافظات؟<span class="pl">+</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img class="flogo" src="logo-white.png" alt="Fragrance House" style="height:34px;width:auto;display:block;margin-bottom:14px">
+        <p class="about">عطور أوريجينال وبدون بوكس، بأسعار أحسن، من سبورتينج الإسكندرية لكل مصر. الدفع عند الاستلام.</p>
+        <div class="pay">
+          <span class="pm"><b>VISA</b></span><span class="pm"><b>Mastercard</b></span><span class="pm"><b>ميزة</b></span><span class="pm"><b>valU</b></span><span class="pm"><b>InstaPay</b></span><span class="pm"><b>فودافون كاش</b></span><span class="pm cod">الدفع عند الاستلام</span>
+        </div>
+      </div>
+      <div><h4>تسوق</h4><ul><li>كل العطور</li><li>رجالي</li><li>نسائي</li><li>يونيسكس</li><li>بدون بوكس</li><li>العروض</li></ul></div>
+      <div><h4>خدمة العملاء</h4><ul><li>سياسة الشحن</li><li>الاستبدال والاسترجاع</li><li>سياسة الخصوصية</li><li>شروط الاستخدام</li><li>تواصل معنا</li></ul></div>
+      <div><h4>تواصل</h4><ul><li>١٧٠ عمر لطفي (الترام) – سبورتينج، الإسكندرية</li><li>01112700119</li><li>Fragrancehouse85@gmail.com</li><li>واتساب</li></ul></div>
+    </div>
+    <div class="news">
+      <div><b>اشترك في النشرة البريدية</b><span>أول ما ينزل عرض أو عطر جديد، يوصلك قبل الكل.</span></div>
+      <form><input placeholder="بريدك الإلكتروني"><button type="button">اشتراك</button></form>
+    </div>
+    <div class="bot"><span>© Fragrance House 2026 — كل الحقوق محفوظة</span><span>الدفع عند الاستلام · شحن لكل محافظات مصر</span></div>
+  </div>
+</footer>
+<a class="wa" href="#" aria-label="واتساب"><svg viewBox="0 0 32 32" fill="currentColor" style="width:28px;height:28px"><path d="M16 4a12 12 0 0 0-10.3 18.2L4 28l6-1.6A12 12 0 1 0 16 4zm0 2.2a9.8 9.8 0 1 1-5 18.2l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 0 1 16 6.2zm-3.6 4.4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.7 2 .8 2.4.7 2.9.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3l-1.6-.8c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.5-.1-.2 0-.3.1-.4l.4-.5c.1-.2.1-.3.2-.5 0-.2 0-.3-.1-.4l-.7-1.6c-.1-.3-.3-.3-.4-.3z"/></svg></a>
+</body></html>
